@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date & Time Button</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #datetime {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="showDateTime()">Show Date & Time</button>
+
+  <div id="datetime"></div>
+
+  <script>
+    function showDateTime() {
+      const now = new Date();
+      document.getElementById("datetime").innerText = now.toString();
+    }
+  </script>
+
+</body>
+</html>
